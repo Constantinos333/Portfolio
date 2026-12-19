@@ -20,41 +20,37 @@
             <a class="btn primary" href="contact.html">Contact</a>
         </nav>
 
-        <section class="page-header">
-            <p class="eyebrow">Projects</p>
-            <h1>Work in progress, documented by evidence level</h1>
-
-            <div class="grid cols-3">
-                <article class="content-card project-card">
-                    <p class="status">ACTIVE — INITIAL SETUP</p>
+        <section class="page-header" aria-labelledby="projects-heading">
+            <p class="eyebrow">Engineering projects</p>
+            <h1 id="projects-heading">Selected work</h1>
+            <div class="grid cols-2">
+                <article class="content-card project-card" id="webcam">
+                    <p class="status">TESTED LOCALLY | C++ / OPENCV</p>
+                    <h2>Webcam Frame Acquisition</h2>
+                    <p>The documented Windows test reported 10 valid frames. It covers normal capture, not object detection. The failure path and a clean-checkout build still need verification.</p>
+                    <p><a class="btn" href="https://github.com/Constantinos333/Portfolio/tree/main/projects/robotics-detection-tracking/phase-01-webcam-capture">Test notes and source</a></p>
+                </article>
+                <article class="content-card project-card" id="sdr-lab">
+                    <p class="status">PLANNED | RECEIVE-ONLY</p>
                     <h2>SDR Lab</h2>
-                    <p>
-                        Practical RF learning platform for spectrum observation, radio communications,
-                        antennas, propagation, DSP and later RF measurement.
-                    </p>
-                    <p><strong>Current evidence:</strong> SDR acquired and project structure established. No physical RF measurements are claimed yet.</p>
-                </article>
-
-                <article class="content-card project-card">
-                    <p class="status">PLANNING</p>
-                    <h2>BuildLedger</h2>
-                    <p>
-                        A version-control and engineering-evidence system for physical builds, tests,
-                        measurements and revision history.
-                    </p>
-                    <p><strong>Current evidence:</strong> product specification, architecture planning and repository setup.</p>
-                </article>
-
-                <article class="content-card project-card">
-                    <p class="status">LEARNING PROJECT</p>
-                    <h2>Browser authentication / audit prototype</h2>
-                    <p>
-                        Earlier vanilla-JavaScript work used to practise forms, validation, state
-                        management and CRUD-style logic.
-                    </p>
-                    <p><strong>Important:</strong> educational prototype only; not production authentication.</p>
+                    <p>Compare reception of one public FM broadcast at two orientations using an RTL-SDR Blog V3 and its dipole. No RF results yet.</p>
+                    <p><a class="btn" href="https://github.com/Constantinos333/Portfolio/blob/main/projects/sdr-lab/01-fm-dipole-orientation/README.md">Experiment plan</a></p>
                 </article>
             </div>
+        </section>
+        <section class="page-header" aria-labelledby="in-progress-heading">
+            <h2 id="in-progress-heading">In progress</h2>
+            <article class="content-card">
+                <h3>BuildLedger</h3>
+                <p>A private product concept for recording engineering tests, measurements, and revisions. Currently at the specification and architecture stage.</p>
+            </article>
+        </section>
+        <section class="page-header" aria-labelledby="earlier-work-heading">
+            <h2 id="earlier-work-heading">Earlier work</h2>
+            <article class="content-card">
+                <h3>Browser authentication and audit prototype</h3>
+                <p>A vanilla JavaScript exercise in forms, validation, and state management. Not production authentication.</p>
+            </article>
         </section>
     </main>
 </body>
