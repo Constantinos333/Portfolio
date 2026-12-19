@@ -1,51 +1,37 @@
-# Engineering Portfolio — Konstantinos Charalampous
+# Engineering Portfolio | Konstantinos Charalampous
 
-This repository hosts my personal engineering portfolio and documents the transition from IT/support and software fundamentals into Electrical & Electronic Engineering.
+I’m studying Electrical & Electronic Engineering at Frederick University, Cyprus, with a focus on practical RF, signal processing, and embedded electronics.
 
-**Profile:** [GitHub](https://github.com/Constantinos333) · [LinkedIn](https://cy.linkedin.com/in/constantinos-charalampous)
+[GitHub](https://github.com/Constantinos333) · [LinkedIn](https://cy.linkedin.com/in/constantinos-charalampous)
 
-## Current direction
+## Selected work
 
-I am studying Electrical & Electronic Engineering at Frederick University and building toward practical capability in:
+### Webcam Frame Acquisition (C++ / OpenCV)
 
-- RF and microwave engineering
-- antennas and propagation
-- software-defined radio (SDR)
-- communications and signal processing
-- electronics and PCB design
-- embedded systems and FPGA
-- engineering measurement and experimentation
+**Tested locally on Windows:** The normal capture path reported 10 valid frames. The failure path and a clean-checkout build have not been independently verified. This is a frame acquisition experiment, not an object detector.
 
-Software remains an important supporting skill for instrumentation, automation, data analysis, and engineering tools.
-
-## Current work
+[Read the test evidence and build instructions](projects/robotics-detection-tracking/phase-01-webcam-capture/README.md)
 
 ### SDR Lab
-A practical RF learning project focused on receiving, observing, and later measuring real radio signals while building understanding of communications, antennas, propagation, and DSP.
 
-Current status: initial lab setup. No physical RF measurements are claimed yet.
+**Planned, receive-only:** Compare reception of one public FM broadcast with the same dipole at two orientations. The setup and test plan are documented. No RF readings are reported yet.
 
-### BuildLedger
-A private product project exploring version control and engineering-evidence tracking for physical engineering builds, tests, measurements, and revisions.
+[Read the test plan and results template](projects/sdr-lab/01-fm-dipole-orientation/README.md)
 
-Current status: product specification and architecture planning.
+## In progress
 
-### Browser authentication/audit prototype
-An earlier JavaScript learning project used to practise structured application logic, validation, CRUD-style state management, and interface design.
+**BuildLedger** is a private product concept for logging the evidence and revisions behind physical engineering builds. It is at the specification and architecture stage.
 
-> This prototype is educational only. It is not production authentication and should not be treated as a security implementation.
+## Earlier work
+
+The browser authentication/audit prototype was an exercise in vanilla JavaScript, form validation, and state management. It is not production authentication.
 
 ## Technical foundation
 
-- HTML / CSS / JavaScript
-- CCNA coursework completed (coursework, not certification)
-- IT support / troubleshooting background
-- Manual machining and precision-measurement experience
-- Member of the Cyprus Amateur Radio Society (CARS), preparing for the amateur radio licensing examination
-
-## Portfolio status
-
-This portfolio is being rebuilt around verifiable engineering work. Projects will increasingly include design decisions, calculations, test methods, measurements, and evidence rather than only screenshots or skill lists.
+- Manual machining and precision measurement
+- IT support and technical troubleshooting
+- Networking fundamentals from completed CCNA coursework (not certification)
+- Cyprus Amateur Radio Society (CARS) member preparing for the licensing examination
 
 ## Licensing
 
